@@ -1,0 +1,51 @@
+{"proaffinity":
+{
+"pythonpath":"/home/weizg/wei/miniconda3/envs/proaffinity/bin/python",
+"scriptpath":"/home/weizg/wei/soft/ProAffinity-GNN-main/ProAffinity-GNN_inference/ProAffinity-GNN_inference.py",
+"adtpath":"/home/weizg/wei/soft/mgltools_x86_64Linux2_1.5.7",
+"target_chainid":"B",
+"device":"gpu",
+"weight": 1.0
+},
+"af3_score":
+{
+"pythonpath":"/home/weizg/wei/miniconda3/envs/af3score/bin/python",
+"af3_score_home_dir": "/home/weizg/wei/soft/AF3Score-main",
+"dbdir":"/home/weizg/wei/soft/AF3Score-main/database", 
+"af3_model_dir":"/home/weizg/wei/soft/alphafold3-3.0.1/models",
+"scores_name": ["pae_interaction","complex_iptm","complex_ca_plddt"],
+"weight": [1.0,1.0,1.0]
+},
+"deeptm":
+{
+    "spd3_pythonpath":"/home/weizg/wei/miniconda3/envs/py2",
+    "deeptm_pythonpath" :"/home/weizg/wei/miniconda3/envs/DeeTM/bin/python",
+    "spd3_scriptpath":"/home/wei/weilin/soft/SPD3-numpy",
+    "psiblast_path": "/home/weizg/wei/soft/ncbi-blast-2.15.0+/bin/psiblast",
+    "hhblits_path": "/home/weizg/wei/soft/hh-suite-3.3.0/bin/hhblits",
+    "deeptm_path": "/home/weizg/wei/soft/DeepTM-master",
+    "unif90_path" : "/home/weizg/wei/dataset/uniref90",
+    "unif30_path" : "/home/weizg/wei/dataset/UniRef30",
+    "weight": 1.0 
+},
+"graphsol":
+{
+    "spd3_pythonpath":"/home/wei/weilin/soft/SPD3-numpy",
+    "spd3_scriptpath":"/home/wei/weilin/soft/SPD3-numpy",
+    "psiblast_path": "/home/weizg/wei/soft/ncbi-blast-2.15.0+/bin/psiblast",
+    "hhblits_path": "/home/weizg/wei/soft/hh-suite-3.3.0/bin/hhblits",
+    "pydca_pythonpath" :"/home/weizg/wei/miniconda3/envs/pydca/bin/python",
+    "pydcat_path":"/home/weizg/wei/soft/pydca-master",
+    "ccmpred_path":"/home/weizg/wei/soft/CCMpred-master/bin/ccmpred",
+    "spot_contact_pythonpath":"/home/weizg/wei/miniconda3/envs/spot-contact/bin/python",
+    "spot_contact_path" :"/home/weizg/wei/soft/SPOT-Contact-Helical-New",
+    "graphsol_pythonpath": "/home/weizg/wei/miniconda3/envs/graphsol/bin/python",
+    "graphsol_path":"/home/weizg/wei/soft/GraphSol",
+    "unif90_path" : "/home/weizg/wei/dataset/uniref90",
+    "unif30_path" : "/home/weizg/wei/dataset/UniRef30",
+    "weight": 1.0 
+},
+"n_cpu":10,
+"n_gpu":4
+}
+
